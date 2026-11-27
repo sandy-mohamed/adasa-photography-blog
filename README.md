@@ -112,3 +112,22 @@ GitHub: [@sandy-mohamed](https://github.com/sandy-mohamed)
 ---
 
 ⭐ If you like this project, feel free to explore it and give it a star!
+
+
+
+## Project Screenshots
+
+### Homepage
+![Homepage](./01-homepage-hero.png)
+
+### Blog Listing
+![Blog Listing](./02-blog-listing.png)
+
+### Pagination
+![Pagination](./03-blog-pagination.png)
+
+### Article Details
+![Article Details](./04-article-details.png)
+
+### Search and Filter
+![Search](./05-search-filter.png)
