@@ -1,40 +1,84 @@
-# Adasa — Photography Blog
+# Adasa — Photography Blog 📸
 
-A responsive Arabic photography blog built with React, Vite, and React Router.
+A modern, responsive Arabic photography blog built with React, Vite, and React Router.
 
-## Features
+## 🌐 Live Demo
 
-- Home page for the photography blog
-- Blog listing with search and category filtering
-- Grid and list display modes
-- Pagination with six posts per page
-- Dynamic blog details pages
-- Custom 404 page
-- Local JSON data (no backend/API required)
-- Arabic right-to-left layout
+**[Visit Adasa Photography Blog](https://adasa-photography-blog-rho.vercel.app/)**
 
-## Tech Stack
+## 📌 About The Project
+
+Adasa is an Arabic photography blog designed to provide photography enthusiasts with helpful articles, tutorials, and practical tips.
+
+The website features a modern dark interface, golden accents, and a fully responsive RTL layout.
+
+## ✨ Features
+
+- Responsive design for desktop and mobile.
+- Arabic RTL user interface.
+- Home page with featured photography content.
+- Blog listing with search functionality.
+- Category filtering.
+- Grid and list display modes.
+- Pagination with six posts per page.
+- Dynamic blog details pages.
+- Custom 404 error page.
+- Local JSON data management.
+- Client-side navigation using React Router.
+
+## 🛠️ Tech Stack
 
 - React
 - Vite
+- JavaScript (ES6+)
 - React Router
 - Lucide React
 - CSS
+- JSON
 
-## Getting Started
+## 📂 Project Structure
+
+```text
+adasa-photography-blog/
+├── index.html
+├── package.json
+├── package-lock.json
+├── vercel.json
+├── README.md
+└── src/
+    ├── components/
+    │   ├── Layout.jsx
+    │   └── PostCard.jsx
+    ├── data/
+    │   └── posts.json
+    ├── pages/
+    │   ├── Home.jsx
+    │   ├── Blog.jsx
+    │   ├── BlogDetails.jsx
+    │   └── NotFound.jsx
+    ├── App.jsx
+    ├── main.jsx
+    └── style.css
+```
+
+## 🚀 Getting Started
 
 ### Prerequisites
-- Node.js (LTS recommended)
+
+- Node.js
 - npm
 
 ### Installation
 
 ```bash
+git clone https://github.com/sandy-mohamed/adasa-photography-blog.git
+
+cd adasa-photography-blog
+
 npm install
+
 npm run dev
 ```
-
-Open the local URL shown in your terminal.
 
 ### Production Build
 
@@ -43,23 +87,28 @@ npm run build
 npm run preview
 ```
 
-## Routes
+## 🔗 Application Routes
 
-- `/` — Home
-- `/blog` — Blog listing
-- `/blog/:id` — Blog details
-- Unknown routes — 404 page
+| Route | Description |
+|---|---|
+| `/` | Home Page |
+| `/blog` | Blog Listing |
+| `/blog/:id` | Blog Details |
+| Unknown routes | Custom 404 Page |
 
-## Project Structure
+## 🚀 Deployment
 
-```text
-adasa-assignment/
-├── index.html
-├── package.json
-├── README.md
-└── src/
-```
+The project is deployed using Vercel and connected to GitHub for deployment updates.
 
-## Notes
+**Live Website:**  
+https://adasa-photography-blog-rho.vercel.app/
 
-This project uses local JSON data for blog content. No external API or backend is required.
+## 👨‍💻 Developer
+
+**Sandy Mohamed**
+
+GitHub: [@sandy-mohamed](https://github.com/sandy-mohamed)
+
+---
+
+⭐ If you like this project, feel free to explore it and give it a star!
